@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="4dp" />
+            <solid android:color="@color/bar_track" />
+        </shape>
+    </item>
+    <!-- scale, not clip, so the moving end stays rounded -->
+    <item android:id="@android:id/progress">
+        <scale android:scaleGravity="start|center_vertical" android:scaleWidth="100%">
+            <shape>
+                <corners android:radius="4dp" />
+                <solid android:color="@color/bar_fill" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

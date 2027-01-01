@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">greatSysMonitor</string>
+    <string name="widget_description">Free RAM and storage, battery wattage, CPU load and uptime</string>
+    <string name="channel_name">Widget refresh</string>
+    <string name="ram_free">RAM free</string>
+    <string name="storage_free">Storage free</string>
+    <string name="battery">Battery</string>
+    <string name="charging">Charging</string>
+    <string name="draining">Draining</string>
+    <string name="idle">Idle</string>
+    <string name="cpu_load">CPU load</string>
+    <string name="uptime">Up %s</string>
+    <string name="of_total">/ %s GB</string>
+    <string name="load_1m">1m</string>
+    <string name="load_5m">5m</string>
+    <string name="load_15m">15m</string>
+    <string name="no_value" translatable="false">–</string>
+</resources>
